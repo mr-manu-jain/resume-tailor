@@ -1,0 +1,30 @@
+Title: Supply Chain Analyst
+Company: NorthRiver Logistics
+Job ID: REQ-44210
+
+About the role:
+We are hiring a Supply Chain Analyst to support procurement, fulfillment, and inventory analytics across our regional distribution centers. You will partner with operations leaders to identify delivery delays, summarize vendor performance trends, and drive weekly operational reporting for stakeholders.
+
+Responsibilities:
+- Analyze procurement, fulfillment, and inventory datasets to identify delivery delays and vendor risk.
+- Build weekly KPI dashboards used by Operations leadership.
+- Coordinate with warehouse and transportation teams to triage exceptions.
+- Summarize vendor performance trends and propose process improvements.
+- Maintain data quality across ERP and warehouse management systems.
+
+Requirements:
+- 1-3 years of experience in analytics, operations, supply chain, or business intelligence.
+- Strong SQL skills.
+- Comfortable working in Excel/Google Sheets at scale.
+- Experience with at least one BI tool (Tableau, Looker, or Power BI).
+- Strong written and verbal communication; ability to present findings to non-technical stakeholders.
+
+Preferred:
+- Exposure to ERP systems (SAP, NetSuite, Oracle).
+- Familiarity with Python or R for data wrangling.
+- Coursework or prior experience in operations, supply chain, or industrial engineering.
+
+What we value:
+- Clear, structured thinking and bias toward action.
+- Ownership of recurring reporting cadences.
+- Eagerness to learn the operational domain.

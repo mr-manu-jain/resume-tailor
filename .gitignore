@@ -1,0 +1,64 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+# Note: bare `lib/` would ignore frontend/lib — use root-only ignores:
+/lib/
+/lib64/
+.venv/
+venv/
+ENV/
+
+# --- Node / Next.js ---
+node_modules/
+.pnpm-store/
+.next/
+out/
+.turbo/
+.vercel/
+*.tsbuildinfo
+next-env.d.ts
+
+# --- Env & secrets ---
+.env
+.env.local
+.env.*.local
+*.pem
+
+# --- IDE / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Local-first runtime data (generated) ---
+data/jobs/
+data/applications.json
+data/rag_examples.json
+# keep the data folder itself
+!data/.gitkeep
+!data/rag_examples.seed.json
+
+# --- Test / coverage ---
+.pytest_cache/
+.coverage
+htmlcov/
+coverage/
+*.log

@@ -1,0 +1,121 @@
+%-------------------------
+% Generic sample resume for tests.
+% Intentionally generic — no real candidate / company / school identifiers.
+%-------------------------
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+
+\pagestyle{fancy}
+\fancyhf{}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Large Sample Candidate} \\ \vspace{1pt}
+    \small 555-555-5555 $|$ \href{mailto:sample.candidate@example.com}{sample.candidate@example.com} $|$
+    \href{https://linkedin.com/in/sample-candidate}{linkedin.com/in/sample-candidate} $|$
+    \href{https://github.com/sample-candidate}{github.com/sample-candidate}
+\end{center}
+
+\section{Summary}
+\small{Generalist software contributor with hands-on Python and SQL experience across data tooling and small services.}
+
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Example State University}{2019 -- 2023}
+      {B.S. in Computer Science, GPA: 3.7}{Anywhere, USA}
+  \resumeSubHeadingListEnd
+
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Acme Internal Tools}{Jun 2023 -- Present}
+      {Software Engineer}{Remote}
+      \resumeItemListStart
+        \resumeItem{\textit{Tools: Python, PostgreSQL, FastAPI, Docker}}
+        \resumeItem{Built internal data tools to automate weekly reporting flows.}
+        \resumeItem{Reduced batch job runtime by 30\% by profiling Python ETL scripts.}
+        \resumeItem{Wrote unit + integration tests improving coverage from 41\% to 78\%.}
+      \resumeItemListEnd
+    \resumeSubheading
+      {University Research Lab}{Jan 2022 -- May 2023}
+      {Research Assistant}{Anywhere, USA}
+      \resumeItemListStart
+        \resumeItem{Cleaned and processed survey datasets with Python and SQL.}
+        \resumeItem{Produced summary dashboards reviewed weekly by faculty.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{Open Data Explorer} $|$ \emph{Python, SQLite, Streamlit}}{2023}
+          \resumeItemListStart
+            \resumeItem{Built a small Streamlit app for exploring open municipal datasets.}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+\section{Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Python, SQL, JavaScript} \\
+     \textbf{Frameworks}{: FastAPI, Streamlit, Pandas} \\
+     \textbf{Tools}{: Docker, Git, PostgreSQL}
+    }}
+ \end{itemize}
+
+\section{Achievements}
+  \resumeSubHeadingListStart
+    \resumeItem{Dean's List, multiple semesters.}
+  \resumeSubHeadingListEnd
+
+\end{document}
